@@ -43,7 +43,7 @@ Novinky: ve výpisu mohou být i přiložené soubory
           "subject": "lidsky čitelné pojmenování předmětu, např. Matematika" (řetězec),
           "range": "rozsah písemky" (řetězec),
           "date": "datum písemky ve formátu den.měsíc.rok bez přebývajících mezer" (řetězec),
-          "group": "zkrácené jméno skupiny, např. ang1" (řetězec),
+          "group": "zkrácené jméno skupiny, např. ang1; VOLITELNÉ - pouze pokud je nastavena skupina" (řetězec),
           "link": { VOLITELNÉ - pouze pokud jsou k písemce přiloženy soubory / odkazy
             "type": "typ odkazu, bylo určeno pro již neexistující podprojekt Zápisů" (řetězec),
             "data": "samotný odkaz, ve verzi 3 je bezpečné toto pole brát jako URL" (řetězec),
@@ -64,7 +64,7 @@ Novinky: znovu přidán autor, tentokrát jako lidsky čitelný text
           "subject": "lidsky čitelné pojmenování předmětu, např. Matematika" (řetězec),
           "range": "rozsah písemky" (řetězec),
           "date": "datum písemky ve formátu den.měsíc.rok bez přebývajících mezer" (řetězec),
-          "group": "zkrácené jméno skupiny, např. ang1" (řetězec),
+          "group": "zkrácené jméno skupiny, např. ang1; VOLITELNÉ - pouze pokud je nastavena skupina" (řetězec),
           "link": { VOLITELNÉ - pouze pokud jsou k písemce přiloženy soubory / odkazy
             "type": "typ odkazu, bylo určeno pro již neexistující podprojekt Zápisů" (řetězec),
             "data": "samotný odkaz, ve verzi 3 je bezpečné toto pole brát jako URL" (řetězec),
